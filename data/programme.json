@@ -1,0 +1,2905 @@
+{
+  "brand": "Qelvora",
+  "release": {
+    "id": "R26.12",
+    "name": "Subscriptions and loyalty update",
+    "go_live": "2026-12-10",
+    "uat_closes": "2026-12-03",
+    "as_of": "2026-11-27"
+  },
+  "markets": [
+    {
+      "code": "DE",
+      "name": "Germany",
+      "active_consumers": 420000,
+      "lead": "Market lead DE"
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "active_consumers": 310000,
+      "lead": "Market lead IT"
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "active_consumers": 260000,
+      "lead": "Market lead ES"
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "active_consumers": 180000,
+      "lead": "Market lead PL"
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "active_consumers": 90000,
+      "lead": "Market lead PT"
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "active_consumers": 70000,
+      "lead": "Market lead CZ"
+    }
+  ],
+  "journeys": [
+    {
+      "code": "J1",
+      "name": "Registration and age verification",
+      "criticality": 5,
+      "regulatory": true
+    },
+    {
+      "code": "J2",
+      "name": "Checkout and payment",
+      "criticality": 5,
+      "regulatory": false
+    },
+    {
+      "code": "J3",
+      "name": "Subscription management",
+      "criticality": 4,
+      "regulatory": false
+    },
+    {
+      "code": "J4",
+      "name": "Device registration and warranty",
+      "criticality": 3,
+      "regulatory": false
+    },
+    {
+      "code": "J5",
+      "name": "Loyalty and rewards",
+      "criticality": 2,
+      "regulatory": false
+    },
+    {
+      "code": "J6",
+      "name": "Consent and marketing preferences",
+      "criticality": 4,
+      "regulatory": true
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "DE-J1-01",
+      "journey": "J1",
+      "market": "DE",
+      "title": "Sign up with email",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J1-02",
+      "journey": "J1",
+      "market": "DE",
+      "title": "Sign up with social login",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J1-03",
+      "journey": "J1",
+      "market": "DE",
+      "title": "Age check: adult consumer passes",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J1-04",
+      "journey": "J1",
+      "market": "DE",
+      "title": "Age check: under-age consumer is blocked",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J1-05",
+      "journey": "J1",
+      "market": "DE",
+      "title": "Age check: retry after document upload",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J1-06",
+      "journey": "J1",
+      "market": "DE",
+      "title": "National age-verification method (market rules)",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J1-07",
+      "journey": "J1",
+      "market": "DE",
+      "title": "Account recovery",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J2-08",
+      "journey": "J2",
+      "market": "DE",
+      "title": "Age-restricted items cannot be bought as guest",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J2-09",
+      "journey": "J2",
+      "market": "DE",
+      "title": "Card payment",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J2-10",
+      "journey": "J2",
+      "market": "DE",
+      "title": "Wallet payment",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J2-11",
+      "journey": "J2",
+      "market": "DE",
+      "title": "Local payment method",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J2-12",
+      "journey": "J2",
+      "market": "DE",
+      "title": "Promo code applied at checkout",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J2-13",
+      "journey": "J2",
+      "market": "DE",
+      "title": "Order confirmation email",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J2-14",
+      "journey": "J2",
+      "market": "DE",
+      "title": "Refund flow",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J3-15",
+      "journey": "J3",
+      "market": "DE",
+      "title": "Start a subscription",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J3-16",
+      "journey": "J3",
+      "market": "DE",
+      "title": "Change delivery frequency",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J3-17",
+      "journey": "J3",
+      "market": "DE",
+      "title": "Pause a subscription",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J3-18",
+      "journey": "J3",
+      "market": "DE",
+      "title": "Cancel a subscription online in two steps",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J3-19",
+      "journey": "J3",
+      "market": "DE",
+      "title": "Renewal reminder sent before charge",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J4-20",
+      "journey": "J4",
+      "market": "DE",
+      "title": "Register device by serial number",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J4-21",
+      "journey": "J4",
+      "market": "DE",
+      "title": "Register device by QR code",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J4-22",
+      "journey": "J4",
+      "market": "DE",
+      "title": "Start a warranty claim",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J4-23",
+      "journey": "J4",
+      "market": "DE",
+      "title": "Firmware update prompt",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J5-24",
+      "journey": "J5",
+      "market": "DE",
+      "title": "Earn points on an order",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J5-25",
+      "journey": "J5",
+      "market": "DE",
+      "title": "Redeem a reward",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J5-26",
+      "journey": "J5",
+      "market": "DE",
+      "title": "Tier upgrade",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J5-27",
+      "journey": "J5",
+      "market": "DE",
+      "title": "Points expiry notice",
+      "regulatory": false,
+      "status": "failed"
+    },
+    {
+      "id": "DE-J6-28",
+      "journey": "J6",
+      "market": "DE",
+      "title": "Marketing opt-in unticked by default",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J6-29",
+      "journey": "J6",
+      "market": "DE",
+      "title": "Withdraw consent",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J6-30",
+      "journey": "J6",
+      "market": "DE",
+      "title": "Preference centre saves changes",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J6-31",
+      "journey": "J6",
+      "market": "DE",
+      "title": "Consent record exported on request",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "DE-J6-32",
+      "journey": "J6",
+      "market": "DE",
+      "title": "Cookie choices respected after login",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J1-01",
+      "journey": "J1",
+      "market": "IT",
+      "title": "Sign up with email",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J1-02",
+      "journey": "J1",
+      "market": "IT",
+      "title": "Sign up with social login",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J1-03",
+      "journey": "J1",
+      "market": "IT",
+      "title": "Age check: adult consumer passes",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J1-04",
+      "journey": "J1",
+      "market": "IT",
+      "title": "Age check: under-age consumer is blocked",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J1-05",
+      "journey": "J1",
+      "market": "IT",
+      "title": "Age check: retry after document upload",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J1-06",
+      "journey": "J1",
+      "market": "IT",
+      "title": "National age-verification method (market rules)",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J1-07",
+      "journey": "J1",
+      "market": "IT",
+      "title": "Account recovery",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J2-08",
+      "journey": "J2",
+      "market": "IT",
+      "title": "Age-restricted items cannot be bought as guest",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J2-09",
+      "journey": "J2",
+      "market": "IT",
+      "title": "Card payment",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J2-10",
+      "journey": "J2",
+      "market": "IT",
+      "title": "Wallet payment",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J2-11",
+      "journey": "J2",
+      "market": "IT",
+      "title": "Local payment method",
+      "regulatory": false,
+      "status": "failed"
+    },
+    {
+      "id": "IT-J2-12",
+      "journey": "J2",
+      "market": "IT",
+      "title": "Promo code applied at checkout",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J2-13",
+      "journey": "J2",
+      "market": "IT",
+      "title": "Order confirmation email",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J2-14",
+      "journey": "J2",
+      "market": "IT",
+      "title": "Refund flow",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J3-15",
+      "journey": "J3",
+      "market": "IT",
+      "title": "Start a subscription",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J3-16",
+      "journey": "J3",
+      "market": "IT",
+      "title": "Change delivery frequency",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J3-17",
+      "journey": "J3",
+      "market": "IT",
+      "title": "Pause a subscription",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J3-18",
+      "journey": "J3",
+      "market": "IT",
+      "title": "Cancel a subscription online in two steps",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J3-19",
+      "journey": "J3",
+      "market": "IT",
+      "title": "Renewal reminder sent before charge",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J4-20",
+      "journey": "J4",
+      "market": "IT",
+      "title": "Register device by serial number",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J4-21",
+      "journey": "J4",
+      "market": "IT",
+      "title": "Register device by QR code",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J4-22",
+      "journey": "J4",
+      "market": "IT",
+      "title": "Start a warranty claim",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J4-23",
+      "journey": "J4",
+      "market": "IT",
+      "title": "Firmware update prompt",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J5-24",
+      "journey": "J5",
+      "market": "IT",
+      "title": "Earn points on an order",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J5-25",
+      "journey": "J5",
+      "market": "IT",
+      "title": "Redeem a reward",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J5-26",
+      "journey": "J5",
+      "market": "IT",
+      "title": "Tier upgrade",
+      "regulatory": false,
+      "status": "failed"
+    },
+    {
+      "id": "IT-J5-27",
+      "journey": "J5",
+      "market": "IT",
+      "title": "Points expiry notice",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J6-28",
+      "journey": "J6",
+      "market": "IT",
+      "title": "Marketing opt-in unticked by default",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J6-29",
+      "journey": "J6",
+      "market": "IT",
+      "title": "Withdraw consent",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J6-30",
+      "journey": "J6",
+      "market": "IT",
+      "title": "Preference centre saves changes",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J6-31",
+      "journey": "J6",
+      "market": "IT",
+      "title": "Consent record exported on request",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "IT-J6-32",
+      "journey": "J6",
+      "market": "IT",
+      "title": "Cookie choices respected after login",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J1-01",
+      "journey": "J1",
+      "market": "ES",
+      "title": "Sign up with email",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J1-02",
+      "journey": "J1",
+      "market": "ES",
+      "title": "Sign up with social login",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J1-03",
+      "journey": "J1",
+      "market": "ES",
+      "title": "Age check: adult consumer passes",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J1-04",
+      "journey": "J1",
+      "market": "ES",
+      "title": "Age check: under-age consumer is blocked",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J1-05",
+      "journey": "J1",
+      "market": "ES",
+      "title": "Age check: retry after document upload",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J1-06",
+      "journey": "J1",
+      "market": "ES",
+      "title": "National age-verification method (market rules)",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J1-07",
+      "journey": "J1",
+      "market": "ES",
+      "title": "Account recovery",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J2-08",
+      "journey": "J2",
+      "market": "ES",
+      "title": "Age-restricted items cannot be bought as guest",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J2-09",
+      "journey": "J2",
+      "market": "ES",
+      "title": "Card payment",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J2-10",
+      "journey": "J2",
+      "market": "ES",
+      "title": "Wallet payment",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J2-11",
+      "journey": "J2",
+      "market": "ES",
+      "title": "Local payment method",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J2-12",
+      "journey": "J2",
+      "market": "ES",
+      "title": "Promo code applied at checkout",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J2-13",
+      "journey": "J2",
+      "market": "ES",
+      "title": "Order confirmation email",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J2-14",
+      "journey": "J2",
+      "market": "ES",
+      "title": "Refund flow",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J3-15",
+      "journey": "J3",
+      "market": "ES",
+      "title": "Start a subscription",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J3-16",
+      "journey": "J3",
+      "market": "ES",
+      "title": "Change delivery frequency",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J3-17",
+      "journey": "J3",
+      "market": "ES",
+      "title": "Pause a subscription",
+      "regulatory": false,
+      "status": "failed"
+    },
+    {
+      "id": "ES-J3-18",
+      "journey": "J3",
+      "market": "ES",
+      "title": "Cancel a subscription online in two steps",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J3-19",
+      "journey": "J3",
+      "market": "ES",
+      "title": "Renewal reminder sent before charge",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J4-20",
+      "journey": "J4",
+      "market": "ES",
+      "title": "Register device by serial number",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J4-21",
+      "journey": "J4",
+      "market": "ES",
+      "title": "Register device by QR code",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J4-22",
+      "journey": "J4",
+      "market": "ES",
+      "title": "Start a warranty claim",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J4-23",
+      "journey": "J4",
+      "market": "ES",
+      "title": "Firmware update prompt",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J5-24",
+      "journey": "J5",
+      "market": "ES",
+      "title": "Earn points on an order",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J5-25",
+      "journey": "J5",
+      "market": "ES",
+      "title": "Redeem a reward",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J5-26",
+      "journey": "J5",
+      "market": "ES",
+      "title": "Tier upgrade",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J5-27",
+      "journey": "J5",
+      "market": "ES",
+      "title": "Points expiry notice",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J6-28",
+      "journey": "J6",
+      "market": "ES",
+      "title": "Marketing opt-in unticked by default",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J6-29",
+      "journey": "J6",
+      "market": "ES",
+      "title": "Withdraw consent",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J6-30",
+      "journey": "J6",
+      "market": "ES",
+      "title": "Preference centre saves changes",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J6-31",
+      "journey": "J6",
+      "market": "ES",
+      "title": "Consent record exported on request",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "ES-J6-32",
+      "journey": "J6",
+      "market": "ES",
+      "title": "Cookie choices respected after login",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J1-01",
+      "journey": "J1",
+      "market": "PL",
+      "title": "Sign up with email",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J1-02",
+      "journey": "J1",
+      "market": "PL",
+      "title": "Sign up with social login",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J1-03",
+      "journey": "J1",
+      "market": "PL",
+      "title": "Age check: adult consumer passes",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J1-04",
+      "journey": "J1",
+      "market": "PL",
+      "title": "Age check: under-age consumer is blocked",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J1-05",
+      "journey": "J1",
+      "market": "PL",
+      "title": "Age check: retry after document upload",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J1-06",
+      "journey": "J1",
+      "market": "PL",
+      "title": "National age-verification method (market rules)",
+      "regulatory": true,
+      "status": "failed"
+    },
+    {
+      "id": "PL-J1-07",
+      "journey": "J1",
+      "market": "PL",
+      "title": "Account recovery",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J2-08",
+      "journey": "J2",
+      "market": "PL",
+      "title": "Age-restricted items cannot be bought as guest",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J2-09",
+      "journey": "J2",
+      "market": "PL",
+      "title": "Card payment",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J2-10",
+      "journey": "J2",
+      "market": "PL",
+      "title": "Wallet payment",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J2-11",
+      "journey": "J2",
+      "market": "PL",
+      "title": "Local payment method",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J2-12",
+      "journey": "J2",
+      "market": "PL",
+      "title": "Promo code applied at checkout",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J2-13",
+      "journey": "J2",
+      "market": "PL",
+      "title": "Order confirmation email",
+      "regulatory": false,
+      "status": "failed"
+    },
+    {
+      "id": "PL-J2-14",
+      "journey": "J2",
+      "market": "PL",
+      "title": "Refund flow",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J3-15",
+      "journey": "J3",
+      "market": "PL",
+      "title": "Start a subscription",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J3-16",
+      "journey": "J3",
+      "market": "PL",
+      "title": "Change delivery frequency",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J3-17",
+      "journey": "J3",
+      "market": "PL",
+      "title": "Pause a subscription",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J3-18",
+      "journey": "J3",
+      "market": "PL",
+      "title": "Cancel a subscription online in two steps",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J3-19",
+      "journey": "J3",
+      "market": "PL",
+      "title": "Renewal reminder sent before charge",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J4-20",
+      "journey": "J4",
+      "market": "PL",
+      "title": "Register device by serial number",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J4-21",
+      "journey": "J4",
+      "market": "PL",
+      "title": "Register device by QR code",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J4-22",
+      "journey": "J4",
+      "market": "PL",
+      "title": "Start a warranty claim",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J4-23",
+      "journey": "J4",
+      "market": "PL",
+      "title": "Firmware update prompt",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J5-24",
+      "journey": "J5",
+      "market": "PL",
+      "title": "Earn points on an order",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J5-25",
+      "journey": "J5",
+      "market": "PL",
+      "title": "Redeem a reward",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J5-26",
+      "journey": "J5",
+      "market": "PL",
+      "title": "Tier upgrade",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J5-27",
+      "journey": "J5",
+      "market": "PL",
+      "title": "Points expiry notice",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J6-28",
+      "journey": "J6",
+      "market": "PL",
+      "title": "Marketing opt-in unticked by default",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J6-29",
+      "journey": "J6",
+      "market": "PL",
+      "title": "Withdraw consent",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J6-30",
+      "journey": "J6",
+      "market": "PL",
+      "title": "Preference centre saves changes",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J6-31",
+      "journey": "J6",
+      "market": "PL",
+      "title": "Consent record exported on request",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PL-J6-32",
+      "journey": "J6",
+      "market": "PL",
+      "title": "Cookie choices respected after login",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J1-01",
+      "journey": "J1",
+      "market": "PT",
+      "title": "Sign up with email",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J1-02",
+      "journey": "J1",
+      "market": "PT",
+      "title": "Sign up with social login",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J1-03",
+      "journey": "J1",
+      "market": "PT",
+      "title": "Age check: adult consumer passes",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J1-04",
+      "journey": "J1",
+      "market": "PT",
+      "title": "Age check: under-age consumer is blocked",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J1-05",
+      "journey": "J1",
+      "market": "PT",
+      "title": "Age check: retry after document upload",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J1-06",
+      "journey": "J1",
+      "market": "PT",
+      "title": "National age-verification method (market rules)",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J1-07",
+      "journey": "J1",
+      "market": "PT",
+      "title": "Account recovery",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J2-08",
+      "journey": "J2",
+      "market": "PT",
+      "title": "Age-restricted items cannot be bought as guest",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J2-09",
+      "journey": "J2",
+      "market": "PT",
+      "title": "Card payment",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J2-10",
+      "journey": "J2",
+      "market": "PT",
+      "title": "Wallet payment",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J2-11",
+      "journey": "J2",
+      "market": "PT",
+      "title": "Local payment method",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J2-12",
+      "journey": "J2",
+      "market": "PT",
+      "title": "Promo code applied at checkout",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J2-13",
+      "journey": "J2",
+      "market": "PT",
+      "title": "Order confirmation email",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J2-14",
+      "journey": "J2",
+      "market": "PT",
+      "title": "Refund flow",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J3-15",
+      "journey": "J3",
+      "market": "PT",
+      "title": "Start a subscription",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J3-16",
+      "journey": "J3",
+      "market": "PT",
+      "title": "Change delivery frequency",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J3-17",
+      "journey": "J3",
+      "market": "PT",
+      "title": "Pause a subscription",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J3-18",
+      "journey": "J3",
+      "market": "PT",
+      "title": "Cancel a subscription online in two steps",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J3-19",
+      "journey": "J3",
+      "market": "PT",
+      "title": "Renewal reminder sent before charge",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J4-20",
+      "journey": "J4",
+      "market": "PT",
+      "title": "Register device by serial number",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J4-21",
+      "journey": "J4",
+      "market": "PT",
+      "title": "Register device by QR code",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J4-22",
+      "journey": "J4",
+      "market": "PT",
+      "title": "Start a warranty claim",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J4-23",
+      "journey": "J4",
+      "market": "PT",
+      "title": "Firmware update prompt",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J5-24",
+      "journey": "J5",
+      "market": "PT",
+      "title": "Earn points on an order",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J5-25",
+      "journey": "J5",
+      "market": "PT",
+      "title": "Redeem a reward",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J5-26",
+      "journey": "J5",
+      "market": "PT",
+      "title": "Tier upgrade",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J5-27",
+      "journey": "J5",
+      "market": "PT",
+      "title": "Points expiry notice",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J6-28",
+      "journey": "J6",
+      "market": "PT",
+      "title": "Marketing opt-in unticked by default",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J6-29",
+      "journey": "J6",
+      "market": "PT",
+      "title": "Withdraw consent",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J6-30",
+      "journey": "J6",
+      "market": "PT",
+      "title": "Preference centre saves changes",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J6-31",
+      "journey": "J6",
+      "market": "PT",
+      "title": "Consent record exported on request",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "PT-J6-32",
+      "journey": "J6",
+      "market": "PT",
+      "title": "Cookie choices respected after login",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J1-01",
+      "journey": "J1",
+      "market": "CZ",
+      "title": "Sign up with email",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J1-02",
+      "journey": "J1",
+      "market": "CZ",
+      "title": "Sign up with social login",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J1-03",
+      "journey": "J1",
+      "market": "CZ",
+      "title": "Age check: adult consumer passes",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J1-04",
+      "journey": "J1",
+      "market": "CZ",
+      "title": "Age check: under-age consumer is blocked",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J1-05",
+      "journey": "J1",
+      "market": "CZ",
+      "title": "Age check: retry after document upload",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J1-06",
+      "journey": "J1",
+      "market": "CZ",
+      "title": "National age-verification method (market rules)",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J1-07",
+      "journey": "J1",
+      "market": "CZ",
+      "title": "Account recovery",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J2-08",
+      "journey": "J2",
+      "market": "CZ",
+      "title": "Age-restricted items cannot be bought as guest",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J2-09",
+      "journey": "J2",
+      "market": "CZ",
+      "title": "Card payment",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J2-10",
+      "journey": "J2",
+      "market": "CZ",
+      "title": "Wallet payment",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J2-11",
+      "journey": "J2",
+      "market": "CZ",
+      "title": "Local payment method",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J2-12",
+      "journey": "J2",
+      "market": "CZ",
+      "title": "Promo code applied at checkout",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J2-13",
+      "journey": "J2",
+      "market": "CZ",
+      "title": "Order confirmation email",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J2-14",
+      "journey": "J2",
+      "market": "CZ",
+      "title": "Refund flow",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J3-15",
+      "journey": "J3",
+      "market": "CZ",
+      "title": "Start a subscription",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J3-16",
+      "journey": "J3",
+      "market": "CZ",
+      "title": "Change delivery frequency",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J3-17",
+      "journey": "J3",
+      "market": "CZ",
+      "title": "Pause a subscription",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J3-18",
+      "journey": "J3",
+      "market": "CZ",
+      "title": "Cancel a subscription online in two steps",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J3-19",
+      "journey": "J3",
+      "market": "CZ",
+      "title": "Renewal reminder sent before charge",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J4-20",
+      "journey": "J4",
+      "market": "CZ",
+      "title": "Register device by serial number",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J4-21",
+      "journey": "J4",
+      "market": "CZ",
+      "title": "Register device by QR code",
+      "regulatory": false,
+      "status": "blocked"
+    },
+    {
+      "id": "CZ-J4-22",
+      "journey": "J4",
+      "market": "CZ",
+      "title": "Start a warranty claim",
+      "regulatory": false,
+      "status": "blocked"
+    },
+    {
+      "id": "CZ-J4-23",
+      "journey": "J4",
+      "market": "CZ",
+      "title": "Firmware update prompt",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J5-24",
+      "journey": "J5",
+      "market": "CZ",
+      "title": "Earn points on an order",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J5-25",
+      "journey": "J5",
+      "market": "CZ",
+      "title": "Redeem a reward",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J5-26",
+      "journey": "J5",
+      "market": "CZ",
+      "title": "Tier upgrade",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J5-27",
+      "journey": "J5",
+      "market": "CZ",
+      "title": "Points expiry notice",
+      "regulatory": false,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J6-28",
+      "journey": "J6",
+      "market": "CZ",
+      "title": "Marketing opt-in unticked by default",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J6-29",
+      "journey": "J6",
+      "market": "CZ",
+      "title": "Withdraw consent",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J6-30",
+      "journey": "J6",
+      "market": "CZ",
+      "title": "Preference centre saves changes",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J6-31",
+      "journey": "J6",
+      "market": "CZ",
+      "title": "Consent record exported on request",
+      "regulatory": true,
+      "status": "passed"
+    },
+    {
+      "id": "CZ-J6-32",
+      "journey": "J6",
+      "market": "CZ",
+      "title": "Cookie choices respected after login",
+      "regulatory": true,
+      "status": "passed"
+    }
+  ],
+  "defects": [
+    {
+      "id": "DEF-301",
+      "scenario": "DE-J5-27",
+      "journey": "J5",
+      "market": "DE",
+      "title": "Expiry notice shows date in US format",
+      "severity": "minor",
+      "status": "open",
+      "workaround": true
+    },
+    {
+      "id": "DEF-302",
+      "scenario": "IT-J2-11",
+      "journey": "J2",
+      "market": "IT",
+      "title": "Local payment method times out on 3-D Secure step",
+      "severity": "major",
+      "status": "open",
+      "workaround": true
+    },
+    {
+      "id": "DEF-303",
+      "scenario": "IT-J5-26",
+      "journey": "J5",
+      "market": "IT",
+      "title": "Tier badge not updated until next login",
+      "severity": "minor",
+      "status": "open",
+      "workaround": true
+    },
+    {
+      "id": "DEF-304",
+      "scenario": "ES-J3-17",
+      "journey": "J3",
+      "market": "ES",
+      "title": "Paused subscription resumes one cycle early",
+      "severity": "major",
+      "status": "open",
+      "workaround": true
+    },
+    {
+      "id": "DEF-305",
+      "scenario": "PL-J1-06",
+      "journey": "J1",
+      "market": "PL",
+      "title": "National age-verification step can be skipped on app",
+      "severity": "critical",
+      "status": "open",
+      "workaround": false
+    },
+    {
+      "id": "DEF-306",
+      "scenario": "PL-J2-13",
+      "journey": "J2",
+      "market": "PL",
+      "title": "Confirmation email subject not translated",
+      "severity": "minor",
+      "status": "open",
+      "workaround": true
+    },
+    {
+      "id": "DEF-307",
+      "scenario": "DE-J2-09",
+      "journey": "J2",
+      "market": "DE",
+      "title": "Card payment double-charged on network retry",
+      "severity": "major",
+      "status": "fixed",
+      "workaround": false
+    },
+    {
+      "id": "DEF-308",
+      "scenario": "IT-J1-04",
+      "journey": "J1",
+      "market": "IT",
+      "title": "Under-age consumer could reach checkout after back button",
+      "severity": "critical",
+      "status": "fixed",
+      "workaround": false
+    },
+    {
+      "id": "DEF-309",
+      "scenario": "ES-J6-29",
+      "journey": "J6",
+      "market": "ES",
+      "title": "Consent withdrawal not saved on mobile web",
+      "severity": "major",
+      "status": "fixed",
+      "workaround": false
+    },
+    {
+      "id": "DEF-310",
+      "scenario": "PL-J3-18",
+      "journey": "J3",
+      "market": "PL",
+      "title": "Cancellation needed a phone call in one flow",
+      "severity": "major",
+      "status": "fixed",
+      "workaround": false
+    },
+    {
+      "id": "DEF-311",
+      "scenario": "PT-J3-15",
+      "journey": "J3",
+      "market": "PT",
+      "title": "Subscription start shows wrong currency symbol",
+      "severity": "minor",
+      "status": "fixed",
+      "workaround": false
+    },
+    {
+      "id": "DEF-312",
+      "scenario": "CZ-J2-10",
+      "journey": "J2",
+      "market": "CZ",
+      "title": "Wallet payment button missing on small screens",
+      "severity": "major",
+      "status": "fixed",
+      "workaround": false
+    },
+    {
+      "id": "DEF-313",
+      "scenario": "IT-J6-31",
+      "journey": "J6",
+      "market": "IT",
+      "title": "Consent export missing marketing channel field",
+      "severity": "major",
+      "status": "fixed",
+      "workaround": false
+    },
+    {
+      "id": "DEF-314",
+      "scenario": "DE-J1-03",
+      "journey": "J1",
+      "market": "DE",
+      "title": "Adult consumer rejected when document has two surnames",
+      "severity": "critical",
+      "status": "fixed",
+      "workaround": false
+    }
+  ],
+  "signoffs": [
+    {
+      "market": "DE",
+      "signed": true,
+      "by": "Market lead DE",
+      "on": "2026-11-26"
+    },
+    {
+      "market": "IT",
+      "signed": false,
+      "by": "",
+      "on": null
+    },
+    {
+      "market": "ES",
+      "signed": false,
+      "by": "",
+      "on": null
+    },
+    {
+      "market": "PL",
+      "signed": false,
+      "by": "",
+      "on": null
+    },
+    {
+      "market": "PT",
+      "signed": true,
+      "by": "Market lead PT",
+      "on": "2026-11-25"
+    },
+    {
+      "market": "CZ",
+      "signed": false,
+      "by": "",
+      "on": null
+    }
+  ],
+  "kpis": [
+    {
+      "kpi": "Availability",
+      "market": "DE",
+      "unit": "%",
+      "target": 99.9,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        99.96,
+        99.96,
+        99.98,
+        99.96,
+        99.96,
+        99.96,
+        99.95,
+        99.96
+      ]
+    },
+    {
+      "kpi": "Availability",
+      "market": "IT",
+      "unit": "%",
+      "target": 99.9,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        99.96,
+        99.96,
+        99.93,
+        99.94,
+        99.93,
+        99.96,
+        99.96,
+        99.93
+      ]
+    },
+    {
+      "kpi": "Availability",
+      "market": "ES",
+      "unit": "%",
+      "target": 99.9,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        99.97,
+        99.97,
+        99.96,
+        99.95,
+        99.94,
+        99.93,
+        99.95,
+        99.93
+      ]
+    },
+    {
+      "kpi": "Availability",
+      "market": "PL",
+      "unit": "%",
+      "target": 99.9,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        99.92,
+        99.92,
+        99.91,
+        99.93,
+        99.93,
+        99.39,
+        99.93,
+        99.94
+      ]
+    },
+    {
+      "kpi": "Availability",
+      "market": "PT",
+      "unit": "%",
+      "target": 99.9,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        99.97,
+        99.98,
+        99.97,
+        99.96,
+        99.99,
+        99.99,
+        99.98,
+        99.98
+      ]
+    },
+    {
+      "kpi": "Availability",
+      "market": "CZ",
+      "unit": "%",
+      "target": 99.9,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        99.93,
+        99.93,
+        99.93,
+        99.92,
+        99.95,
+        99.54,
+        99.95,
+        99.94
+      ]
+    },
+    {
+      "kpi": "Checkout conversion",
+      "market": "DE",
+      "unit": "%",
+      "target": 3.0,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        3.51,
+        3.48,
+        3.28,
+        3.33,
+        3.5,
+        3.39,
+        3.52,
+        3.38
+      ]
+    },
+    {
+      "kpi": "Checkout conversion",
+      "market": "IT",
+      "unit": "%",
+      "target": 3.0,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        2.8,
+        2.93,
+        2.97,
+        2.84,
+        2.8,
+        2.86,
+        2.71,
+        2.61
+      ]
+    },
+    {
+      "kpi": "Checkout conversion",
+      "market": "ES",
+      "unit": "%",
+      "target": 3.0,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        3.11,
+        3.14,
+        3.1,
+        3.09,
+        3.27,
+        3.12,
+        3.21,
+        3.19
+      ]
+    },
+    {
+      "kpi": "Checkout conversion",
+      "market": "PL",
+      "unit": "%",
+      "target": 3.0,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        3.03,
+        3.16,
+        3.01,
+        3.13,
+        3.01,
+        3.08,
+        3.03,
+        3.04
+      ]
+    },
+    {
+      "kpi": "Checkout conversion",
+      "market": "PT",
+      "unit": "%",
+      "target": 3.0,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        3.41,
+        3.37,
+        3.25,
+        3.39,
+        3.23,
+        3.27,
+        3.39,
+        3.33
+      ]
+    },
+    {
+      "kpi": "Checkout conversion",
+      "market": "CZ",
+      "unit": "%",
+      "target": 3.0,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        2.9,
+        3.12,
+        2.93,
+        2.94,
+        3.07,
+        2.96,
+        2.95,
+        2.9
+      ]
+    },
+    {
+      "kpi": "Age-verification success",
+      "market": "DE",
+      "unit": "%",
+      "target": 92.0,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        93.93,
+        94.62,
+        94.14,
+        94.64,
+        94.32,
+        94.43,
+        95.14,
+        94.48
+      ]
+    },
+    {
+      "kpi": "Age-verification success",
+      "market": "IT",
+      "unit": "%",
+      "target": 92.0,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        93.1,
+        93.51,
+        92.56,
+        92.52,
+        93.57,
+        93.44,
+        92.65,
+        92.57
+      ]
+    },
+    {
+      "kpi": "Age-verification success",
+      "market": "ES",
+      "unit": "%",
+      "target": 92.0,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        94.14,
+        94.42,
+        93.38,
+        94.43,
+        94.34,
+        93.94,
+        93.69,
+        93.25
+      ]
+    },
+    {
+      "kpi": "Age-verification success",
+      "market": "PL",
+      "unit": "%",
+      "target": 92.0,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        89.85,
+        91.15,
+        84.13,
+        90.79,
+        90.16,
+        90.95,
+        90.64,
+        90.21
+      ]
+    },
+    {
+      "kpi": "Age-verification success",
+      "market": "PT",
+      "unit": "%",
+      "target": 92.0,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        93.55,
+        94.31,
+        93.4,
+        93.62,
+        94.08,
+        94.49,
+        94.16,
+        93.69
+      ]
+    },
+    {
+      "kpi": "Age-verification success",
+      "market": "CZ",
+      "unit": "%",
+      "target": 92.0,
+      "higher_is_better": true,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        93.18,
+        92.19,
+        91.92,
+        92.28,
+        92.52,
+        91.98,
+        92.15,
+        92.42
+      ]
+    },
+    {
+      "kpi": "Page load p95",
+      "market": "DE",
+      "unit": "s",
+      "target": 2.5,
+      "higher_is_better": false,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        2.11,
+        2.04,
+        2.08,
+        2.16,
+        2.18,
+        2.13,
+        2.13,
+        2.11
+      ]
+    },
+    {
+      "kpi": "Page load p95",
+      "market": "IT",
+      "unit": "s",
+      "target": 2.5,
+      "higher_is_better": false,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        2.24,
+        2.23,
+        2.22,
+        2.37,
+        2.33,
+        2.37,
+        2.22,
+        2.32
+      ]
+    },
+    {
+      "kpi": "Page load p95",
+      "market": "ES",
+      "unit": "s",
+      "target": 2.5,
+      "higher_is_better": false,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        2.2,
+        2.24,
+        2.17,
+        2.28,
+        2.13,
+        2.21,
+        2.24,
+        2.26
+      ]
+    },
+    {
+      "kpi": "Page load p95",
+      "market": "PL",
+      "unit": "s",
+      "target": 2.5,
+      "higher_is_better": false,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        2.44,
+        2.43,
+        2.45,
+        2.47,
+        2.38,
+        2.43,
+        2.46,
+        2.46
+      ]
+    },
+    {
+      "kpi": "Page load p95",
+      "market": "PT",
+      "unit": "s",
+      "target": 2.5,
+      "higher_is_better": false,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        1.99,
+        2.05,
+        2.06,
+        2.01,
+        2.02,
+        1.98,
+        2.01,
+        2.02
+      ]
+    },
+    {
+      "kpi": "Page load p95",
+      "market": "CZ",
+      "unit": "s",
+      "target": 2.5,
+      "higher_is_better": false,
+      "weeks": [
+        "W40",
+        "W41",
+        "W42",
+        "W43",
+        "W44",
+        "W45",
+        "W46",
+        "W47"
+      ],
+      "values": [
+        2.63,
+        2.72,
+        2.78,
+        2.76,
+        2.74,
+        2.68,
+        2.74,
+        2.71
+      ]
+    }
+  ],
+  "incidents": [
+    {
+      "id": "INC-2027",
+      "title": "Consent banner not shown after app update",
+      "journey": "J6",
+      "markets": [
+        "DE",
+        "IT",
+        "ES",
+        "PL",
+        "PT",
+        "CZ"
+      ],
+      "started": "2026-09-22",
+      "duration_min": 300,
+      "consumers_affected": 41000,
+      "regulatory": true,
+      "root_cause": "Release regression",
+      "actions": [
+        {
+          "title": "Consent scenarios added to the regression suite",
+          "owner": "QA lead",
+          "due": "2026-10-06",
+          "status": "done"
+        },
+        {
+          "title": "Consent check added to the market release checklist",
+          "owner": "Digital Operations",
+          "due": "2026-10-13",
+          "status": "done"
+        }
+      ]
+    },
+    {
+      "id": "INC-2033",
+      "title": "Age-verification provider outage",
+      "journey": "J1",
+      "markets": [
+        "PL"
+      ],
+      "started": "2026-10-14",
+      "duration_min": 210,
+      "consumers_affected": 9800,
+      "regulatory": true,
+      "root_cause": "Third-party provider",
+      "actions": [
+        {
+          "title": "Review provider SLA and service credits",
+          "owner": "Procurement",
+          "due": "2026-11-15",
+          "status": "overdue"
+        },
+        {
+          "title": "Fallback verification route when the provider is down",
+          "owner": "D&IT identity",
+          "due": "2026-12-12",
+          "status": "in_progress"
+        }
+      ]
+    },
+    {
+      "id": "INC-2038",
+      "title": "Slow product pages during seasonal campaign",
+      "journey": "J2",
+      "markets": [
+        "DE"
+      ],
+      "started": "2026-10-27",
+      "duration_min": 140,
+      "consumers_affected": 26000,
+      "regulatory": false,
+      "root_cause": "Capacity",
+      "actions": [
+        {
+          "title": "Load test before every campaign launch",
+          "owner": "D&IT platform",
+          "due": "2026-11-10",
+          "status": "done"
+        }
+      ]
+    },
+    {
+      "id": "INC-2041",
+      "title": "Payment provider timeouts at checkout",
+      "journey": "J2",
+      "markets": [
+        "PL",
+        "CZ"
+      ],
+      "started": "2026-11-05",
+      "duration_min": 95,
+      "consumers_affected": 18400,
+      "regulatory": false,
+      "root_cause": "Third-party provider",
+      "actions": [
+        {
+          "title": "Provider failover with automatic retry",
+          "owner": "D&IT payments",
+          "due": "2026-12-05",
+          "status": "in_progress"
+        },
+        {
+          "title": "Status message template for market teams",
+          "owner": "Digital Operations",
+          "due": "2026-11-12",
+          "status": "done"
+        }
+      ]
+    },
+    {
+      "id": "INC-2045",
+      "title": "Loyalty points not credited after orders",
+      "journey": "J5",
+      "markets": [
+        "IT"
+      ],
+      "started": "2026-11-18",
+      "duration_min": 600,
+      "consumers_affected": 12500,
+      "regulatory": false,
+      "root_cause": "Data synchronisation",
+      "actions": [
+        {
+          "title": "Daily reconciliation and consumer notification",
+          "owner": "D&IT CRM",
+          "due": "2026-11-30",
+          "status": "in_progress"
+        }
+      ]
+    },
+    {
+      "id": "INC-2019",
+      "title": "Subscription renewal reminders delayed",
+      "journey": "J3",
+      "markets": [
+        "ES",
+        "PT"
+      ],
+      "started": "2026-09-08",
+      "duration_min": 720,
+      "consumers_affected": 7200,
+      "regulatory": false,
+      "root_cause": "Batch scheduling",
+      "actions": [
+        {
+          "title": "Move reminder job to event trigger",
+          "owner": "D&IT CRM",
+          "due": "2026-09-30",
+          "status": "done"
+        }
+      ]
+    },
+    {
+      "id": "INC-2047",
+      "title": "QR device registration fails on older app versions",
+      "journey": "J4",
+      "markets": [
+        "CZ"
+      ],
+      "started": "2026-11-21",
+      "duration_min": 480,
+      "consumers_affected": 2100,
+      "regulatory": false,
+      "root_cause": "App version support",
+      "actions": [
+        {
+          "title": "Support QR registration on the two previous app versions",
+          "owner": "D&IT apps",
+          "due": "2026-12-08",
+          "status": "in_progress"
+        }
+      ]
+    }
+  ],
+  "improvements": [
+    {
+      "id": "IMP-01",
+      "title": "Fallback age-verification route when the provider is down",
+      "journey": "J1",
+      "markets": [
+        "DE",
+        "IT",
+        "ES",
+        "PL",
+        "PT",
+        "CZ"
+      ],
+      "consumer_value": 5,
+      "risk_reduction": 5,
+      "scalability": 4,
+      "effort": "M",
+      "source": "INC-2033, UAT Poland"
+    },
+    {
+      "id": "IMP-02",
+      "title": "Payment provider failover",
+      "journey": "J2",
+      "markets": [
+        "PL",
+        "CZ"
+      ],
+      "consumer_value": 5,
+      "risk_reduction": 4,
+      "scalability": 4,
+      "effort": "L",
+      "source": "INC-2041"
+    },
+    {
+      "id": "IMP-03",
+      "title": "Consent check in every market's release checklist",
+      "journey": "J6",
+      "markets": [
+        "DE",
+        "IT",
+        "ES",
+        "PL",
+        "PT",
+        "CZ"
+      ],
+      "consumer_value": 3,
+      "risk_reduction": 5,
+      "scalability": 5,
+      "effort": "S",
+      "source": "INC-2027"
+    },
+    {
+      "id": "IMP-04",
+      "title": "Clearer document-upload guidance in the age check",
+      "journey": "J1",
+      "markets": [
+        "DE",
+        "IT",
+        "ES",
+        "PL",
+        "PT",
+        "CZ"
+      ],
+      "consumer_value": 4,
+      "risk_reduction": 3,
+      "scalability": 5,
+      "effort": "S",
+      "source": "Market feedback"
+    },
+    {
+      "id": "IMP-05",
+      "title": "Pause a subscription from the app",
+      "journey": "J3",
+      "markets": [
+        "ES",
+        "IT",
+        "PT"
+      ],
+      "consumer_value": 4,
+      "risk_reduction": 1,
+      "scalability": 4,
+      "effort": "M",
+      "source": "Market feedback"
+    },
+    {
+      "id": "IMP-06",
+      "title": "Campaign load test as a release gate",
+      "journey": "J2",
+      "markets": [
+        "DE",
+        "IT",
+        "ES",
+        "PL",
+        "PT",
+        "CZ"
+      ],
+      "consumer_value": 3,
+      "risk_reduction": 4,
+      "scalability": 5,
+      "effort": "S",
+      "source": "INC-2038"
+    },
+    {
+      "id": "IMP-07",
+      "title": "Loyalty points reconciliation alert",
+      "journey": "J5",
+      "markets": [
+        "IT"
+      ],
+      "consumer_value": 3,
+      "risk_reduction": 3,
+      "scalability": 4,
+      "effort": "S",
+      "source": "INC-2045"
+    },
+    {
+      "id": "IMP-08",
+      "title": "Local payment method for Czechia",
+      "journey": "J2",
+      "markets": [
+        "CZ"
+      ],
+      "consumer_value": 3,
+      "risk_reduction": 2,
+      "scalability": 1,
+      "effort": "M",
+      "source": "Market request, Czechia"
+    },
+    {
+      "id": "IMP-09",
+      "title": "QR registration on older app versions",
+      "journey": "J4",
+      "markets": [
+        "CZ",
+        "PL"
+      ],
+      "consumer_value": 2,
+      "risk_reduction": 2,
+      "scalability": 3,
+      "effort": "S",
+      "source": "INC-2047"
+    }
+  ],
+  "feedback": [
+    {
+      "market": "DE",
+      "text": "Document upload for the age check rejects photos taken in low light"
+    },
+    {
+      "market": "DE",
+      "text": "Consumers ask why the selfie step is needed after the ID check"
+    },
+    {
+      "market": "DE",
+      "text": "Product pages were slow during the campaign weekend"
+    },
+    {
+      "market": "DE",
+      "text": "Expiry notice for points shows the wrong date format"
+    },
+    {
+      "market": "DE",
+      "text": "Wallet payment works well, fewer declined cards than last quarter"
+    },
+    {
+      "market": "DE",
+      "text": "Warranty claim form asks for the serial twice"
+    },
+    {
+      "market": "IT",
+      "text": "Points from last week's orders are still missing"
+    },
+    {
+      "market": "IT",
+      "text": "Loyalty tier did not change after reaching the threshold"
+    },
+    {
+      "market": "IT",
+      "text": "Local payment method declined on the 3-D Secure step"
+    },
+    {
+      "market": "IT",
+      "text": "Consumers want to pause the subscription from the app, not only the web"
+    },
+    {
+      "market": "IT",
+      "text": "Some help texts are translated literally and read badly"
+    },
+    {
+      "market": "IT",
+      "text": "Checkout loading is slow on older phones"
+    },
+    {
+      "market": "IT",
+      "text": "Age verification asks for a document again after login"
+    },
+    {
+      "market": "ES",
+      "text": "Paused subscription restarted earlier than expected"
+    },
+    {
+      "market": "ES",
+      "text": "Consumers ask to change delivery frequency without calling"
+    },
+    {
+      "market": "ES",
+      "text": "Consent wording in the preference centre is unclear"
+    },
+    {
+      "market": "ES",
+      "text": "Age check document upload fails on some Android devices"
+    },
+    {
+      "market": "ES",
+      "text": "Renewal reminder arrived after the charge"
+    },
+    {
+      "market": "PL",
+      "text": "Age verification provider was down and consumers could not register"
+    },
+    {
+      "market": "PL",
+      "text": "National age check feels long compared with other markets"
+    },
+    {
+      "market": "PL",
+      "text": "Payment timeouts at checkout during peak hours"
+    },
+    {
+      "market": "PL",
+      "text": "Order confirmation email arrives in English"
+    },
+    {
+      "market": "PL",
+      "text": "Device registration by QR does not open the right screen"
+    },
+    {
+      "market": "PL",
+      "text": "Card payment declined for some local banks"
+    },
+    {
+      "market": "PT",
+      "text": "Subscription renewal reminder arrived late"
+    },
+    {
+      "market": "PT",
+      "text": "Consumers like the new rewards catalogue"
+    },
+    {
+      "market": "PT",
+      "text": "Some product descriptions are not translated"
+    },
+    {
+      "market": "PT",
+      "text": "Age check retry after document upload is confusing"
+    },
+    {
+      "market": "CZ",
+      "text": "Device registration by QR fails on older app versions"
+    },
+    {
+      "market": "CZ",
+      "text": "Consumers ask for a local payment method"
+    },
+    {
+      "market": "CZ",
+      "text": "Payment provider timeouts at checkout"
+    },
+    {
+      "market": "CZ",
+      "text": "Product pages load slowly on mobile"
+    },
+    {
+      "market": "CZ",
+      "text": "Warranty claim status is hard to find"
+    }
+  ]
+}

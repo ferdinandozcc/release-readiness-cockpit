@@ -1,0 +1,107 @@
+{
+  "release": {
+    "id": "R26.12",
+    "name": "Subscriptions and loyalty update",
+    "go_live": "10 Dec 2026",
+    "uat_closes": "3 Dec 2026",
+    "as_of": "27 Nov 2026"
+  },
+  "summary": {
+    "markets": 6,
+    "go": 3,
+    "conditional": 2,
+    "no_go": 1,
+    "scenarios": 192,
+    "scenarios_passed": 184,
+    "regulatory_pass_pct": 98.6,
+    "consumers_covered_pct": 86.5,
+    "fixed_in_uat": 8
+  },
+  "markets": [
+    {
+      "code": "DE",
+      "name": "Germany",
+      "decision": "GO",
+      "signoff": "Signed off",
+      "pass_pct": 96.9,
+      "exec_pct": 100.0,
+      "blockers": [],
+      "conditions": []
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "decision": "CONDITIONAL GO",
+      "signoff": "Awaiting sign-off",
+      "pass_pct": 93.8,
+      "exec_pct": 100.0,
+      "blockers": [],
+      "conditions": [
+        "retest and close DEF-302 (local payment method times out on 3-D Secure step) and DEF-303 (tier badge not updated until next login)"
+      ]
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "decision": "GO",
+      "signoff": "Awaiting sign-off",
+      "pass_pct": 96.9,
+      "exec_pct": 100.0,
+      "blockers": [],
+      "conditions": []
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "decision": "NO-GO",
+      "signoff": "Held",
+      "pass_pct": 93.8,
+      "exec_pct": 100.0,
+      "blockers": [
+        "DEF-305 (national age-verification step can be skipped on app)"
+      ],
+      "conditions": [
+        "retest and close DEF-306 (confirmation email subject not translated)"
+      ]
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "decision": "GO",
+      "signoff": "Signed off",
+      "pass_pct": 100.0,
+      "exec_pct": 100.0,
+      "blockers": [],
+      "conditions": []
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "decision": "CONDITIONAL GO",
+      "signoff": "Awaiting sign-off",
+      "pass_pct": 100.0,
+      "exec_pct": 93.8,
+      "blockers": [],
+      "conditions": [
+        "run the 2 blocked scenarios (register device by QR code and start a warranty claim)"
+      ]
+    }
+  ],
+  "incidents": {
+    "actions_overdue": 1,
+    "overdue": [
+      {
+        "incident": "INC-2033",
+        "title": "Review provider SLA and service credits",
+        "owner": "Procurement",
+        "due": "15 Nov 2026"
+      }
+    ]
+  },
+  "top_improvement": {
+    "id": "IMP-01",
+    "title": "Fallback age-verification route when the provider is down",
+    "score": 97,
+    "score_max": 100
+  }
+}
