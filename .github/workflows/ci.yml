@@ -1,0 +1,14 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pytest
+      - name: Tests (go/no-go rules, impact scoring, prioritisation, grounding check)
+        run: python -m pytest -q
+      - name: Rebuild the report (fails if the release message is not grounded)
+        run: python build.py
