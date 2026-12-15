@@ -1,6 +1,6 @@
 # Release readiness cockpit
 
-<a href="https://ferdinandozcc.github.io/release-readiness-cockpit/"><img src="docs/hero.png" alt="Release readiness report: go/no-go across six markets, UAT coverage, incident impact and priorities" width="100%"></a>
+<a href="https://ferdinandozcc.github.io/release-readiness-cockpit/"><img src="docs/header.gif" alt="A short tour of the release report: go/no-go by market, UAT coverage, open defects and what each market is told" width="100%"></a>
 
 **[▶ Open the live report](https://ferdinandozcc.github.io/release-readiness-cockpit/)** (no install, works on a phone)
 
