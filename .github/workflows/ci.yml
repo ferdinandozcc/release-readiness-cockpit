@@ -12,3 +12,5 @@ jobs:
         run: python -m pytest -q
       - name: Rebuild the report (fails if the release message is not grounded)
         run: python build.py
+      - name: README images match the code
+        run: pip install -r tools/requirements-art.txt && python tools/readme_art.py --check
