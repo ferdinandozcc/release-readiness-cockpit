@@ -2,13 +2,34 @@
 
 <a href="https://ferdinandozcc.github.io/release-readiness-cockpit/"><img src="docs/header.gif" alt="A short tour of the release report: go/no-go by market, UAT coverage, open defects and what each market is told" width="100%"></a>
 
-**[▶ Open the live report](https://ferdinandozcc.github.io/release-readiness-cockpit/)** (no install, works on a phone)
+One release is going live in six markets. This report tells the steering meeting where it can launch, where it can launch with conditions and where it must wait, and why.
 
-**In 30 seconds.** One release is going live in six markets. This report tells the steering meeting where it can launch, where it can launch with conditions, and where it must wait, and why. The go/no-go is computed from criteria agreed before testing, never typed by hand. The message to market teams is drafted by AI from the same data and is only sent if a check confirms every figure and decision in it.
+**[▶ Open the live report](https://ferdinandozcc.github.io/release-readiness-cockpit/)** · no install, works on a phone · fictional client (Qelvora) and synthetic data
 
-*Fictional client (Qelvora) and synthetic data. The method is the point.*
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/scorecard-dark.svg"><img src="docs/readme/scorecard-light.svg" alt="6 markets, one release, 3 go, 2 with conditions, 1 must wait. 192 test scenarios run, 184 passed. 98.6% of regulatory scenarios passed, anything under 100% is a hard stop. 5 criteria, agreed before testing, the go or no-go is computed, never typed." width="100%"></picture>
 
-## What the report answers
+The go or no-go is computed from criteria agreed before testing, never typed by hand. The message to the market teams is drafted by AI from the same data, and it only goes out if a check confirms every figure and decision in it.
+
+## How it works
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/flow-dark.svg"><img src="docs/readme/flow-light.svg" alt="From test results to what each market is told. Criteria first (five of them, agreed before testing starts), Test results (scenarios, defects and sign-offs by market), Code decides (go, go with conditions or no-go for each market), AI drafts (the message to the market teams), A check (blocks a wrong figure or a market left out)." width="100%"></picture>
+
+## Use it for your release
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/adapt-dark.svg"><img src="docs/readme/adapt-light.svg" alt="Your criteria. Hard stops and conditions written down before testing, so nobody argues the bar on launch day. Your markets. Markets, journeys, scenarios, defects and sign-offs in one data model, here filled with fictional data. Your scoring. Incident impact and improvement priority as two short formulas anyone can read and change. Your message. A template by default, or a language model with one variable. The same check applies to both." width="100%"></picture>
+
+## Try it
+
+```bash
+python -m pytest -q      # 12 tests
+python build.py          # writes data/*.json, docs/index.html and docs/release-message.md
+```
+
+Standard library only. GitHub Pages serves `docs/`.
+
+## The detail
+
+<details><summary><b>What the report answers</b></summary>
 
 | Question a release manager gets asked | Where it is answered |
 |---|---|
@@ -21,7 +42,9 @@
 | What are markets telling us? | **Market feedback** grouped into themes across markets |
 | What do we tell the markets? | A **release message** drafted from the data and checked before it goes out |
 
-## How decisions are made
+</details>
+
+<details><summary><b>How decisions are made</b></summary>
 
 **Go/no-go** (criteria agreed before UAT starts):
 
@@ -39,7 +62,9 @@ Failing C1 or C2 is a **NO-GO**. Failing only C3 to C5 is a **CONDITIONAL GO** w
 
 **Improvement priority** = 20 × (0.35 consumer value + 0.25 market impact + 0.25 risk reduction + 0.15 scalability), each scored 1–5. Market impact comes from the share of active consumers in the markets that benefit. Effort sequences the work but does not change its value.
 
-## AI with a check
+</details>
+
+<details><summary><b>AI with a check</b></summary>
 
 The release message can be written by a template (default) or by a language model (`RRC_MODE=llm`, needs `anthropic` and an API key). Either way, `rrc/comms.py::check` blocks publication if the draft:
 
@@ -49,16 +74,9 @@ The release message can be written by a template (default) or by a language mode
 
 The build fails in CI if the check fails, and the tests include drafts that should be rejected.
 
-## Run it
+</details>
 
-```bash
-python -m pytest -q      # 12 tests
-python build.py          # writes data/*.json, docs/index.html and docs/release-message.md
-```
-
-Standard library only. GitHub Pages serves `docs/`.
-
-## Structure
+<details><summary><b>Where things are</b></summary>
 
 ```
 rrc/model.py       data model: markets, journeys, scenarios, defects, sign-offs, KPIs, incidents, improvements, feedback
@@ -67,8 +85,11 @@ rrc/readiness.py   go/no-go rules, coverage, summary
 rrc/ops.py         platform KPIs, incident impact, prioritisation, feedback themes
 rrc/comms.py       release message, template or AI, and the grounding check
 rrc/site.py        the static report page (no external scripts or fonts)
+tools/readme_art.py  the images in this file, with a check in CI
 build.py           builds everything; exits with an error if the message is not grounded
 ```
+
+</details>
 
 ---
 Built by Ferdinando Zanardi. Fictional client and synthetic data.
